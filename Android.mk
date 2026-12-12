@@ -4,6 +4,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter TB8703N,$(TARGET_DEVICE)),)
+ifneq ($(filter TB8703F TB8703N,$(TARGET_DEVICE)),)
 
 endif

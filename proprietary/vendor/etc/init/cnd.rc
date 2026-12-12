@@ -1,4 +1,6 @@
 service vendor.cnd /system/vendor/bin/cnd
     class main
+    # build62 P0-3: CNE app removed for the WiFi-only image; do not start at boot.
+    disabled
     user system
     group system wifi inet radio wakelock net_admin
