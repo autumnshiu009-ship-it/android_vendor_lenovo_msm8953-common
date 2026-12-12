@@ -6,8 +6,6 @@
 # imsdatadaemon starts with root and UID will be downgraded to RADIO.
 service vendor.ims_rtp_daemon /vendor/bin/ims_rtp_daemon
     class main
-    # build62 P0-3: no IMS APK/client in the WiFi-only image; do not start at boot.
-    disabled
     user system
     group radio vendor_qti_diag inet log
 

@@ -5,8 +5,6 @@
 
 service vendor.imsqmidaemon /vendor/bin/imsqmidaemon
     class main
-    # build62 P0-3: no IMS APK/client in the WiFi-only image; do not start at boot.
-    disabled
     user radio
     socket ims_qmid stream 0660 system radio
     group radio vendor_qti_diag log
